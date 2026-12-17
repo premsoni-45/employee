@@ -1,10 +1,13 @@
 import './sections.css'
 import SearchIcon from './SearchIcon'
+import { useState } from 'react'
 
 
 
 
 function Section({searchitem, setsearchitem}) {
+
+    const[searchitem, setsearchitem] = useState("");
 
     
 
