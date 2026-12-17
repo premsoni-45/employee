@@ -1,0 +1,95 @@
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.employee-table {
+    padding-top: 20px;
+    
+}
+
+.table-header {
+    width: 1299px;
+    display: flex;
+    justify-content: end;
+    gap: 80px;
+}     
+
+th {
+    font-family: 'Poppins';
+    font-weight: 400;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 8px 4px 14px;
+    border: 1px solid #cfcfcf;
+    border-radius: 22px;
+    background: #fff;
+}
+
+.search-box input {
+    width: 190px;
+    border: 0;
+    outline: 0;
+    font: inherit;
+    background: transparent;
+}
+
+.search-box .search-button {
+    display: grid;
+    place-items: center;
+    padding: 6px;
+    border-radius: 50%;
+    background: transparent;
+    color: #333;
+    cursor: pointer;
+}
+
+.search-button svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.filter-button {
+    font-size: 14px;
+    padding: 5px;
+    color: black;
+    background-color: #fff;
+    font-family: 'Poppins';
+    border: 0px;
+    border-radius: 20px;
+}
+.main-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:5px;
+    width: 1299px;
+}
+.employee-table {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.table-filter {
+    display: flex;
+    gap: 20px;
+}
+
+select {
+    border: none;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: 'Poppins';
+}
+

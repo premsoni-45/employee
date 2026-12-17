@@ -1,0 +1,271 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.table-container {
+    width: 100%;
+    padding: 15px 20px;
+    overflow-x: auto;
+}
+
+.container {
+    width: 100%;
+    padding: 20px 10px;
+    background: #fcf9f9;
+    border-radius: 15px;
+    overflow-x: auto;
+}
+
+/* Table */
+.employee-table {
+    width: 100%;
+    min-width: 1250px;
+    display: flex;
+    flex-direction: column;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* Table Heading */
+.employee-table th {
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 16px 8px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+/* Pagination Container */
+
+.pagination-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+    padding: 15px 10px;
+}
+
+/* Show Entries */
+
+.show-entries {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.show-entries label {
+    font-size: 14px;
+}
+
+.show-entries select {
+    padding: 7px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Pagination Info */
+
+.pagination-info {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Pagination Buttons */
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pagination button {
+    padding: 8px 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.pagination button:hover:not(:disabled) {
+    background: #2563eb;
+    color: white;
+}
+
+.pagination button.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .pagination-container {
+        justify-content: center;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+.table{
+    margin: 10px;
+}
+
+/* Table Data */
+.employee-table td {
+    padding: 13px 8px;
+    text-align: center;
+    vertical-align: middle;
+    color: #2c2c2c;
+    font-size: 13px;
+    font-weight: 400;
+    border-bottom: 1px solid #e9edf3;
+    overflow-wrap: anywhere;
+}
+
+/* Row Hover */
+.employee-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.employee-table tbody tr:hover {
+    background-color: #f5f7fc;
+}
+
+/* Column Width */
+.employee-table th:nth-child(1),
+.employee-table td:nth-child(1) {
+    width: 100px;
+}
+
+.employee-table th:nth-child(2),
+.employee-table td:nth-child(2) {
+    width: 150px;
+}
+
+.employee-table th:nth-child(3),
+.employee-table td:nth-child(3) {
+    width: 220px;
+}
+
+.employee-table th:nth-child(4),
+.employee-table td:nth-child(4) {
+    width: 140px;
+}
+
+.employee-table th:nth-child(5),
+.employee-table td:nth-child(5) {
+    width: 90px;
+}
+
+.employee-table th:nth-child(6),
+.employee-table td:nth-child(6) {
+    width: 140px;
+}
+
+.employee-table th:nth-child(7),
+.employee-table td:nth-child(7) {
+    width: 150px;
+}
+
+.employee-table th:nth-child(8),
+.employee-table td:nth-child(8) {
+    width: 120px;
+}
+
+.employee-table th:nth-child(9),
+.employee-table td:nth-child(9) {
+    width: 200px;
+}
+
+.employee-table th:nth-child(10),
+.employee-table td:nth-child(10) {
+    width: 140px;
+}
+
+.update-error {
+    color: #b91c1c;
+    font-size: 14px;
+    margin-top: 16px;
+}
+
+/* Action Buttons */
+.update-and-delete {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* Delete */
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 19px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+/* Update */
+.update-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.update-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .table-container {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .employee-table {
+        min-width: 1250px;
+    }
+}

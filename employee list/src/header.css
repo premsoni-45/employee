@@ -1,0 +1,46 @@
+header#header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ebebeb;
+}
+.container-header {
+    width: 1299px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul.nav {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+a {
+    color: black;
+    text-decoration: none;
+}
+
+
+
+.h2{
+    font-weight: 500;
+}
+
+.header-button {
+    font-size: 18px;
+    background: linear-gradient(135deg, #6c63ff, #8b5cf6);
+    padding: 8px 16px;
+    color: white;
+    border: 0px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(108, 99, 255, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.header-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(108, 99, 255, 0.4);
+}
+
